@@ -1,0 +1,8 @@
+{
+  "version": "12.4",
+  "url": "https://github.com/nooraldeenali55-ux/labnoor-update/releases/download/v12.4/NoorLab_Setup.exe",
+  "sha256": "57889ee212c2d43e12fc95fc07ca66f513decbb4fc30fa69c9445b7284475812",
+  "signature": "418e9f6289ca86cac9520400590b8a587b45d68085738352d4a54f73955e81c17cdf76211d45d5ec2d9e4edd2c4710ca61246ad0edccf1c7708397ce094e0607",
+  "notes": "التحديث التلقائي من داخل البرنامج\nتحسينات في الواجهة والمساعد",
+  "mandatory": false
+}

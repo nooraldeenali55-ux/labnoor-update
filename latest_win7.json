@@ -1,0 +1,8 @@
+{
+  "version": "12.4",
+  "url": "https://github.com/nooraldeenali55-ux/labnoor-update/releases/download/v12.4/NoorLab_Setup_Win7.exe",
+  "sha256": "8e249dc826bd8f30205ae59b904bb4682d2f5d9f57e6724c9e3f763291a353a1",
+  "signature": "e83a729c5f39336353defee1046f0f55f7c98f7763bd2c667159e0b5d81d945c3ffb6bc241a03007e93d043c5407c9a52e270cf24376e74a25064e7283f8ec0f",
+  "notes": "التحديث التلقائي من داخل البرنامج\nتحسينات في الواجهة والمساعد",
+  "mandatory": false
+}

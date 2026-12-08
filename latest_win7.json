@@ -1,8 +1,8 @@
 {
-  "version": "12.4",
-  "url": "https://github.com/nooraldeenali55-ux/labnoor-update/releases/download/v12.4/NoorLab_Setup_Win7.exe",
-  "sha256": "8e249dc826bd8f30205ae59b904bb4682d2f5d9f57e6724c9e3f763291a353a1",
-  "signature": "e83a729c5f39336353defee1046f0f55f7c98f7763bd2c667159e0b5d81d945c3ffb6bc241a03007e93d043c5407c9a52e270cf24376e74a25064e7283f8ec0f",
-  "notes": "التحديث التلقائي من داخل البرنامج\nتحسينات في الواجهة والمساعد",
+  "version": "12.5",
+  "url": "https://github.com/nooraldeenali55-ux/labnoor-update/releases/download/v12.5/NoorLab_Setup_Win7.exe",
+  "sha256": "df5815dee80aa6e63c4b83272a4fd12370524fcdb41210ee98789eda9f272751",
+  "signature": "0cc9c96f6e54a14f671bfce28014df3fb55fb42ae464b5dfa3f04fa9c2f3be2de7d45e154a7e2b6f306b5057637cd26f42e64df97daa81d3adfb1744a982750e",
+  "notes": "• قفل البرنامج بكلمة سر خاصة\n• تصميم جديد لصفحتي الإدارة وإدارة التحاليل\n• استيراد المرضى والنتائج من برنامج آخر (Excel و Access وغيرها)\n• اختيار تلاوة الفتح من قائمة\n• ترتيب أسطر السائل المنوي بالأسهم\n• إصلاح المساعد وبعض النوافذ",
   "mandatory": false
 }

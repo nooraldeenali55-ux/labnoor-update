@@ -1,8 +1,8 @@
 {
   "version": "12.5",
   "url": "https://github.com/nooraldeenali55-ux/labnoor-update/releases/download/v12.5/NoorLab_Setup_Win7.exe",
-  "sha256": "12939084a9efb02bba6e3dbc0d5e7e0e9caca368cc9e151cafe43b4adfcf2e44",
-  "signature": "0ab66bf19cab3fe3df8e0be73f3e542578c696683dd3636ffb28e9f428e0ea333ab88a7d8e769192648c7a879c1d0d5f4a8ac1a97e8abb415cbaec8f2ab9020e",
+  "sha256": "992f3ade4cc8fb93f8b42235b0b369e70a6fd298ec77b7d05224f5112873b57b",
+  "signature": "f02dadf72f02cc779acc9f6ec3b86066831600e9de22051ed0cb804c1d4520f0ef65f8aeec45aa81ab1f76d59121cef293b8ef1cff88b028041dc400f7a21108",
   "notes": "• تحليل التروبونين و hs-CRP ودلائل أورام جديدة\n• قوائم التسجيل تفتح أسرع بلا وميض\n• قفل البرنامج الرئيسي بكلمة سر خاصة\n• تصميم جديد لصفحتي الإدارة وإدارة التحاليل\n• استيراد المرضى والنتائج من برنامج آخر\n• إصلاح المساعد وتحسينات أخرى",
   "mandatory": false
 }

@@ -1,8 +1,8 @@
 {
   "version": "12.5",
   "url": "https://github.com/nooraldeenali55-ux/labnoor-update/releases/download/v12.5/NoorLab_Setup.exe",
-  "sha256": "e1b17ec48dfa05a5e385e4e9fce66ac2a97166ab3fbccd6bb5d5371d1b0a9b86",
-  "signature": "f10d47ea752775cf9568ce60a42601b42313240bd93aac6d5fccb0cbe6ab4534e24b35d2558eb1d02ae8f56560581e9dcee3a8337cc1153af8109c808f2e5001",
-  "notes": "• تحليل التروبونين و hs-CRP ودلائل أورام جديدة\n• قوائم التسجيل تفتح أسرع بلا وميض\n• قفل البرنامج الرئيسي بكلمة سر خاصة\n• تصميم جديد لصفحتي الإدارة وإدارة التحاليل\n• استيراد المرضى والنتائج من برنامج آخر\n• إصلاح المساعد وتحسينات أخرى",
+  "sha256": "d69306e0be16e0fc8e855cc22c36093b5c2e24b5a36fc4b2bf9c5dda029e24c8",
+  "signature": "06fe43c21c36f410e6b4fe7754c9c5af29aac7b83c18376d3c3ada42502764f0eac4bac89004d3965c075efb6616e6cb70eee989847d7e07681160de29a00b0d",
+  "notes": "• المخزون: مصروف الكِت الحالي، وكواشف CBC بالمل، وعرض أوضح\n• استنتاج الجنس من الاسم عند استيراد البيانات\n• خيار «مكان الوحدة» في التقرير المطبوع\n• تحليل التروبونين و hs-CRP ودلائل أورام جديدة\n• قفل البرنامج بكلمة سر، وإصلاحات أخرى",
   "mandatory": false
 }

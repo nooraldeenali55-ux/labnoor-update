@@ -1,8 +1,8 @@
 {
-  "version": "12.5",
-  "url": "https://github.com/nooraldeenali55-ux/labnoor-update/releases/download/v12.5/NoorLab_Setup_Win7.exe",
-  "sha256": "0f69e0a7fad5de56dad124ba873711829d69988dadef3fa357a881cfc0c67ee4",
-  "signature": "1d37e6c6122416562901f04748c359b9c06b5f3abd7b2abf3cc23bdde06319bea56666ec4208fcf7228ae7366663e3cac3c2d0f0f28243562ee1b213cd472203",
-  "notes": "• المخزون: مصروف الكِت الحالي، وكواشف CBC بالمل، وعرض أوضح\n• استنتاج الجنس من الاسم عند استيراد البيانات\n• خيار «مكان الوحدة» في التقرير المطبوع\n• تحليل التروبونين و hs-CRP ودلائل أورام جديدة\n• قفل البرنامج بكلمة سر، وإصلاحات أخرى",
+  "version": "12.6",
+  "url": "https://github.com/nooraldeenali55-ux/labnoor-update/releases/download/v12.6/NoorLab_Setup_Win7.exe",
+  "sha256": "fd56e517c548092b9fbd6e6f8da957a4a9a52c3edfa33e5421349ae49bb7167d",
+  "signature": "708b0ed1800f1a64bcc9d343ee781782097346c8c3801249d1930d21b3460f3f886d29c8dfee5b85e2eefc378c2b9faadb3f406bd44f617aa9e5f04fec33460c",
+  "notes": "• إصلاح خصم اليوم التلقائي\n• حساب اليوم: أرقام متطابقة وورقة طباعة جديدة\n• المصاريف وصافي الربح\n• شكل أحدث لواجهة المخزون",
   "mandatory": false
 }

@@ -1,8 +1,8 @@
 {
-  "version": "12.6",
-  "url": "https://github.com/nooraldeenali55-ux/labnoor-update/releases/download/v12.6/NoorLab_Setup.exe",
-  "sha256": "3261d0716496b5172fa89cf7b38f1f8bcd07aff6a68bae0739a62379fa87ef87",
-  "signature": "946903311aaf6eee202ca01a2d4fbf3f9fefb9d16dbbb7562f8f2e05d35d043310da8ebc5aae82e5e880bc9ddc7635a10a43763ca7c30e6011a4886f2d33370f",
-  "notes": "• إصلاح خصم اليوم التلقائي\n• حساب اليوم: أرقام متطابقة وورقة طباعة جديدة\n• المصاريف وصافي الربح\n• شكل أحدث لواجهة المخزون",
+  "version": "12.6.1",
+  "url": "https://github.com/nooraldeenali55-ux/labnoor-update/releases/download/v12.6.1/NoorLab_Setup.exe",
+  "sha256": "7a8407400fe86012b2b74d58810eba4726d0468f811d8517679cd65a8922588c",
+  "signature": "2b3e07c4569588b50f162d0b88572d3fd07d2935a5aad9a71afb1f55f973e4ac2194e8d42c35144d5e007430f6a5c100fd9cf0c5631139781b5c362fb606ef01",
+  "notes": "• إصلاح: حفظ سعر تحليل السائل المنوي عند الحفظ المباشر\n• تنبيهات المراقبة أقصر: عند حذف نتيجة CBC يُكتب «CBC» بدل كل حقولها\n• تحسين سرعة الواجهة الحديثة\n• خيارات «شكل البرنامج» في الإعدادات",
   "mandatory": false
 }
